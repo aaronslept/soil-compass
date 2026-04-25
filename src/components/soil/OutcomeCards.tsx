@@ -56,14 +56,12 @@ function StatCard({
   suffix,
   accent,
   valueClass,
-  icon,
 }: {
   label: string;
   value: string;
   suffix?: React.ReactNode;
   accent: string;
   valueClass?: string;
-  icon?: React.ReactNode;
 }) {
   return (
     <div className="rounded-xl border border-border bg-card p-5">
