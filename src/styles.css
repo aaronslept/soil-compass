@@ -197,6 +197,14 @@
   font-feature-settings: "tnum";
 }
 
+/* Camera scan line animation */
+@keyframes scan-line {
+  0%   { left: -2px; opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { left: 100%; opacity: 0; }
+}
+
 /* Hide default number input spinners for a cleaner look */
 input[type="number"]::-webkit-outer-spin-button,
 input[type="number"]::-webkit-inner-spin-button {

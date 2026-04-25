@@ -35,6 +35,17 @@ export const METRIC_UNITS: Record<MetricKey, string> = {
   co2: "µmol/m²/s",
 };
 
+export const METRIC_DESCRIPTIONS: Record<MetricKey, string> = {
+  ph: "Acidity/alkalinity scale (0–14). Most crops prefer 6–7. Too high or low locks out nutrients.",
+  nitrogen: "Primary growth nutrient. Low nitrogen stunts growth; excess can burn roots.",
+  moisture: "Percentage of water in the soil. Affects root oxygen and nutrient transport.",
+  drainage: "How quickly water moves through. Poor drainage causes root suffocation.",
+  organicMatter: "Decomposed plant/animal material. Powers microbial life and water retention.",
+  conductivity: "Dissolved salt concentration. High levels stress roots and reduce water uptake.",
+  temperature: "Soil warmth drives microbial activity. Most biology activates between 15–28 °C.",
+  co2: "CO₂ released by soil microbes — a direct measure of biological activity.",
+};
+
 const clamp = (n: number, lo = 0, hi = 100) => Math.max(lo, Math.min(hi, n));
 
 /* -------------------- SBAI -------------------- */
