@@ -59,11 +59,23 @@ function Index() {
 
             {/* Tabbed deep dive */}
             <Tabs defaultValue="overview" className="w-full">
-              <TabsList className="h-10 bg-muted/60">
-                <TabsTrigger value="overview" className="text-sm">Overview</TabsTrigger>
-                <TabsTrigger value="readings" className="text-sm">Readings</TabsTrigger>
-                <TabsTrigger value="plan" className="text-sm">Plan</TabsTrigger>
-                <TabsTrigger value="details" className="text-sm">Details</TabsTrigger>
+              <TabsList className="h-14 bg-muted/60">
+                <TabsTrigger value="overview" className="flex flex-col items-center gap-0.5 py-1.5">
+                  <span className="text-sm">Overview</span>
+                  <span className="text-[10px] text-muted-foreground font-normal">Soil health</span>
+                </TabsTrigger>
+                <TabsTrigger value="readings" className="flex flex-col items-center gap-0.5 py-1.5">
+                  <span className="text-sm">Readings</span>
+                  <span className="text-[10px] text-muted-foreground font-normal">Edit & scan</span>
+                </TabsTrigger>
+                <TabsTrigger value="plan" className="flex flex-col items-center gap-0.5 py-1.5">
+                  <span className="text-sm">Plan</span>
+                  <span className="text-[10px] text-muted-foreground font-normal">Actions & prep</span>
+                </TabsTrigger>
+                <TabsTrigger value="details" className="flex flex-col items-center gap-0.5 py-1.5">
+                  <span className="text-sm">Details</span>
+                  <span className="text-[10px] text-muted-foreground font-normal">Full metrics</span>
+                </TabsTrigger>
               </TabsList>
 
               {/* OVERVIEW: scenario story + constraint + trend */}
