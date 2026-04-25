@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Compass, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { TopBar } from "@/components/soil/TopBar";
 import { Footer } from "@/components/soil/Footer";
 import { Section } from "@/components/soil/Section";
@@ -29,29 +29,12 @@ function AboutPage() {
     <div className="min-h-screen flex flex-col">
       <TopBar />
       <main className="flex-1">
-        <section className="relative overflow-hidden">
-          <div className="absolute inset-0 -z-10">
-            <div
-              className="blob"
-              style={{
-                top: "-20%",
-                left: "20%",
-                width: "55vw",
-                height: "55vw",
-                background:
-                  "radial-gradient(circle, var(--color-sage) 0%, transparent 70%)",
-              }}
-            />
-          </div>
-          <div className="mx-auto max-w-3xl px-6 pt-32 pb-16">
-            <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card/70 px-3 py-1 text-xs font-medium text-muted-foreground backdrop-blur">
-              <Compass className="h-3 w-3 text-[var(--color-soil)]" />
-              About SoilCompass
-            </div>
-            <h1 className="mt-5 text-4xl md:text-6xl font-semibold tracking-tight text-foreground leading-[1.05]">
+        <section className="border-b border-border">
+          <div className="mx-auto max-w-3xl px-6 pt-20 pb-12">
+            <h1 className="text-3xl md:text-4xl font-semibold tracking-tight text-foreground">
               The decision under every harvest is buried in the soil.
             </h1>
-            <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
+            <p className="mt-4 text-base text-muted-foreground leading-relaxed">
               SoilCompass is a demo of what soil intelligence could feel like in your pocket: pick a
               scenario, pick a crop, set a planting date, edit a single reading or simulate a camera
               scan — and watch readiness, yield, risk, and a weekly prep plan recompute live.
